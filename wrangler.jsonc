@@ -1,0 +1,11 @@
+{
+  // Cloudflare Workers — static assets only (no server code needed).
+  // Change "name" to "hilpatelportfolio" if you want to reuse your current Worker and URL.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "way-of-the-machine",
+  "compatibility_date": "2025-11-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
