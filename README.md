@@ -1,6 +1,6 @@
 # 機械の道 · The Way of the Machine
 
-A cinematic, scroll-driven samurai-manga portfolio for **Hil Patel, AI Engineer**.
+A cinematic, scroll-driven samurai-manga portfolio for **Hil Patel, AI Engineer**. 
 Built with **React 19 + TypeScript + Vite**, animated with **GSAP ScrollTrigger** and **Lenis** smooth scroll,
 and deployed as static files on **Cloudflare Workers**. Node.js runs the dev server and the build.
 
